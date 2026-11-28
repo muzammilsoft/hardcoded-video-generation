@@ -1,0 +1,5 @@
+name: "hardcoded_video_generation"
+title: "Hardcoded Video Generation"
+description: "Build a complete video from images, text, and audio with ffmpeg and Python when the system video generator is unavailable."
+category: "Work and knowledge"
+include_in_prompt: true
